@@ -1,3 +1,5 @@
+> **Archived Nov 2026.** No longer maintained. Unarchive in GitHub if needed.
+
 # GeoLambda: geospatial AWS Lambda Layer
 
 Forked from [developmentseed/geolambda](https://github.com/developmentseed/geolambda) to add support for geoPDFs and deploy it to `ca-central-1`.
